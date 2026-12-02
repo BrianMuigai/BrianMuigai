@@ -1,0 +1,69 @@
+# Refreshes the gh-ascii profile card in dark_mode.svg / light_mode.svg.
+#
+# The committed SVGs are a snapshot: stars, followers and uptime drift. This
+# re-renders both themes daily and commits only when the card actually changed.
+# The daily change also keeps the repository active, so GitHub does not disable
+# the scheduled workflows after 60 days of inactivity.
+#
+# To use a custom portrait instead of the GitHub avatar, save it as
+# assets/avatar.png. The workflow switches to it automatically on the next run.
+
+name: Refresh gh-ascii card
+
+on:
+  schedule:
+    # Daily at 06:17 UTC.
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-gh-ascii-card
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render both themes
+        env:
+          HANDLE: BrianMuigai
+          GH_ASCII_URL: https://gh.crafter.run
+          # ASCII resolution, 40-160. Higher is more detailed and wider.
+          COLS: "110"
+        run: |
+          render() {
+            theme="$1"
+            if [ -f assets/avatar.png ]; then
+              echo "Rendering $theme card from assets/avatar.png"
+              curl -fsSL --retry 3 --retry-delay 5 \
+                -X POST "$GH_ASCII_URL/$HANDLE" \
+                -F "image=@assets/avatar.png" \
+                -F "theme=$theme" \
+                -F "cols=$COLS" \
+                -o "${theme}_mode.svg"
+            else
+              echo "No assets/avatar.png; rendering $theme card from the GitHub avatar"
+              curl -fsSL --retry 3 --retry-delay 5 \
+                "$GH_ASCII_URL/$HANDLE?theme=$theme&cols=$COLS" \
+                -o "${theme}_mode.svg"
+            fi
+          }
+          render dark
+          render light
+
+      - name: Commit only if the card changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg
+          if git diff --cached --quiet; then
+            echo "Card unchanged - nothing to commit."
+          else
+            git commit -m "chore: refresh gh-ascii card"
+            git push
+          fi

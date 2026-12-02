@@ -1,60 +1,60 @@
-
 <p align="center">
-  <img src="https://img.shields.io/badge/flutter-00599C?style=flat-square&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java"/>
-  <img src="https://img.shields.io/badge/-kotlin-E34A86?style=flat-square&logo=kotlin"/>
-  <img src="https://img.shields.io/badge/-python-00599C?style=flat-square&logo=python"/>
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-android-E34F26?style=flat-square&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3"/>
-  <img src="https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap"/>
-  <img src="https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku"/>
-  <img src="https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript"/>
-  <img src="https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js"/>
-  <img src="https://img.shields.io/badge/-React-black?style=flat-square&logo=react"/>
-  <img src="https://img.shields.io/badge/-linux-black?style=flat-square&logo=linux"/>
-  <img src="https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql"/>
-  <img src="https://img.shields.io/badge/-Git-black?style=flat-square&logo=git"/>
-  <img src="https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github"/>
-  </p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg" />
+    <img src="./dark_mode.svg" alt="Brian Muigai - ASCII GitHub profile card" width="100%" />
+  </picture>
 </p>
 
-
-
-#### Who I am?
-- A software engineer based in **[Kenya](https://en.wikipedia.org/wiki/Kenya), [Nairobi](https://en.wikipedia.org/wiki/Nairobi).** 
-- Over 7 years of hands-on experience in **tech consulting, stakeholder engagement, product development.**
-- Developed products for **financial service, Ride Hailing and Deliveries, Ecommerce, retail,** and **logistics** business domains.
-- Have built **native, hybrid,** and **server** apps targeting **multi-platform** and **cross-platform** ecosystems in **monolithic** and **microservices** architectures.
-</p>
-
-
-#### What I like to disscuss about? 
-- 💬 Ask me about `artificial Inteligence` `Data Science` `web APIs` `system design` `scalability` `design patterns` `data structures` `coding speed hacks` `clean code` `requirement analysis` `choice of frameworks` and `tech culture`.
-
-#### What my skill set looks like?
-- 🖥 **Front-end:** 
-  - **📜 Languages:** • ` Flutter` • `XML` • `Jetpack Compose`
-  
-- 🗄️ **Back-end:**
-  - **📜 Languages:** • `🧙🏻‍♂️ Python, Java, Javascript`
-  - **🔭 Frameworks:** • [Flask](https://flask.palletsprojects.com/en/2.2.x/) • [NodeJs](https://nodejs.org/en) • [Springboot](https://spring.io/) • [Django](https://www.djangoproject.com/) • [Laravel](https://laravel.com/)
-  - **💾 Databases:** • [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-2019) • [MongoDB](https://www.mongodb.com/) • [LiteDB](https://www.litedb.org/) • [SQLite](https://www.sqlite.org/index.html)
-  - **🎛 System architecture:** • [Monolithic](https://microservices.io/patterns/monolithic.html) • [Microservices](https://microservices.io/patterns/microservices.html)
-  - **🔌 Communication protocols:** • [REST](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design) • [Web Socket](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
-- 🎡 **Software development ecosystem:**
-  - **📁 Code repository:** • [Git](https://git-scm.com/) • [BitBucket](https://bitbucket.org/product)
-  - **🗃 Project management:** • [Jira Scrum Boards](https://www.atlassian.com/software/jira/features/scrum-boards) • [Trello](https://trello.com)
-  - **🗂 CI/CD:** • [Fastlane](https://www.fastlane.tools/) • [Circle CI](https://circleci.com) • [Github Actions](https://github.com/features/actions)
-  
-#### What's interesting about me?  
-  - 😎 I am an **ambivert**.
-  - 🧐 I love to be very **precise** and **thorough**. I hate **procrastinating**.
-  - ✍️ I write about **why a certain code is written instead of what** in the comments.
-  - ⏱️ I'm a **workaholic** and drink a lot of ☕ **coffee**.
-  - 😅 I just can't **resist the urge** to **explore** a new **tech** released in the **Mobile and Microservice** ecosystem.
-
+<h2 align="center">Brian Muigai</h2>
 
 <p align="center">
-  <img src="https://github.com/BrianMuigai/BrianMuigai/raw/output/github-contribution-grid-snake.svg" alt="snake"></center>
+  <strong>Senior Software Engineer</strong> · Backend &amp; Enterprise Integration · AI Systems
+</p>
+
+<p align="center">
+  Nairobi, Kenya ·
+  <a href="mailto:brianmuigai1@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/brian-muigai-a11902133/">LinkedIn</a> ·
+  <a href="https://x.com/MuigaiBrian">X</a> ·
+  <a href="https://brian-muigai.vercel.app">Website</a> ·
+  <a href="https://brian-muigai.vercel.app/resume.pdf"><strong>Résumé (PDF)</strong></a>
+</p>
+
+---
+
+## What I do
+
+Senior software engineer with **7+ years** building applications and backend services across **fintech, logistics and the public sector**. Most of that time has gone into connecting mobile and backend systems, making them hold up on unreliable networks, and keeping financial and personal data safe.
+
+I work end to end: Java/Spring Boot and Python/Node services, REST and event-driven integration, Android and Flutter clients, and the tests, CI/CD and observability that make releases predictable. Lately I've been building **LLM tool integrations and agent workflows** that keep sensitive actions behind explicit human approval.
+
+## Skills
+
+**Backend & integration**  
+`Java` `Spring Boot` `Python` `Flask` `Node.js` `TypeScript` `REST/JSON APIs` `microservices` `RabbitMQ` `webhooks` `async & event-driven processing`
+
+**API management & security**  
+`AWS API Gateway` `NGINX` `OAuth 2.0` `JWT` `authentication & authorization` `secrets management` `encryption` `input validation` `audit logging`
+
+**Reliability patterns**  
+`idempotency` `retries` `timeouts` `circuit breakers` `queue-based processing` `failure recovery` `conflict handling`
+
+**AI & agent integration**  
+`OpenAI` `Google Gemini` `LangChain` `LangGraph` `MCP` `function calling` `tool use` `Ollama / Qwen` `OCR` `computer vision`
+
+**Data, cloud & quality**  
+`MySQL` `PostgreSQL` `SQLite` `Redis` `AWS` `GCP` `Docker` `JUnit` `Mockito` `Pytest` `GitHub Actions` `CircleCI` `CI/CD`
+
+**Application engineering**  
+`Android` `Java` `Kotlin` `Jetpack Compose` `Flutter` `Dart` `Kotlin Multiplatform` `Clean Architecture` `offline-first sync`
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrianMuigai/BrianMuigai/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BrianMuigai/BrianMuigai/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/BrianMuigai/BrianMuigai/output/github-contribution-grid-snake.svg" alt="Contribution graph snake animation" width="100%" />
+  </picture>
 </p>
