@@ -56,11 +56,16 @@ jobs:
           render dark
           render light
 
+      - name: Build stacked layout for narrow screens
+        run: |
+          python3 .github/scripts/stack_card.py dark_mode.svg dark_mode_mobile.svg
+          python3 .github/scripts/stack_card.py light_mode.svg light_mode_mobile.svg
+
       - name: Commit only if the card changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dark_mode.svg light_mode.svg
+          git add dark_mode.svg light_mode.svg dark_mode_mobile.svg light_mode_mobile.svg
           if git diff --cached --quiet; then
             echo "Card unchanged - nothing to commit."
           else

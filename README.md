@@ -1,5 +1,7 @@
 <p align="center">
   <picture>
+    <source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="./dark_mode_mobile.svg" />
+    <source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="./light_mode_mobile.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg" />
     <img src="./dark_mode.svg" alt="Brian Muigai - ASCII GitHub profile card" width="100%" />
@@ -16,9 +18,7 @@
   Nairobi, Kenya ·
   <a href="mailto:brianmuigai1@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/brian-muigai-a11902133/">LinkedIn</a> ·
-  <a href="https://x.com/MuigaiBrian">X</a> ·
-  <a href="https://brian-muigai.vercel.app">Website</a> ·
-  <a href="https://brian-muigai.vercel.app/resume.pdf"><strong>Résumé (PDF)</strong></a>
+  <a href="https://brian-muigai.vercel.app">Website</a>
 </p>
 
 ---
