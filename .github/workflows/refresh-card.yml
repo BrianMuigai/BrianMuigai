@@ -56,6 +56,11 @@ jobs:
           render dark
           render light
 
+      - name: Replace contact details with skills
+        run: |
+          python3 .github/scripts/rewrite_card.py dark_mode.svg
+          python3 .github/scripts/rewrite_card.py light_mode.svg
+
       - name: Build stacked layout for narrow screens
         run: |
           python3 .github/scripts/stack_card.py dark_mode.svg dark_mode_mobile.svg

@@ -15,12 +15,10 @@
 </p>
 
 <p align="center">
-  <code>Java · Spring Boot · Python</code> ·
-  <code>REST · RabbitMQ · webhooks</code> ·
-  <code>offline-first · idempotency · retries</code> ·
-  <code>OAuth 2.0 · JWT · audit trails</code> ·
-  <code>LangGraph · MCP · human-in-the-loop</code> ·
-  <code>Android · Kotlin · Compose · Flutter</code>
+  Nairobi, Kenya ·
+  <a href="mailto:brianmuigai1@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/brian-muigai-a11902133/">LinkedIn</a> ·
+  <a href="https://brian-muigai.vercel.app">Website</a>
 </p>
 
 ---
